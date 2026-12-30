@@ -1,0 +1,20 @@
+{
+  "package": "@openreceive/elements",
+  "version": "0.6.21",
+  "files": {
+    "openreceive-checkout.css": {
+      "bytes": 223124,
+      "sha256": "d7e7dfd351d1d2fd1504ec985dac9cf94e4b6960338e091304cb3d84d721db60"
+    },
+    "openreceive-checkout.js": {
+      "bytes": 791489,
+      "sha256": "0a8f40b4bce5c4944a2a34ddec2ffa96391ea045b584b31adc0dee09f6c2a972"
+    },
+    "openreceive-checkout.js.map": {
+      "bytes": 1369858,
+      "sha256": "d9dce0182f284f7dcb672da7a0002a61bb7b617b4a749d1851ccf181f8f63138"
+    }
+  },
+  "source": "https://github.com/openreceive/openreceive",
+  "build": "npm run build:packages"
+}
